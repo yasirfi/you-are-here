@@ -1,0 +1,735 @@
+{
+ "end": "You get one shot.",
+ "cards": [
+  {
+   "stage": "earth",
+   "kind": "Reflection",
+   "statement": "Your carbon and oxygen were made inside stars that died before the Sun was born.",
+   "data": "Forged by helium fusion in old stars",
+   "source": {
+    "label": "Meißner, fine-tuning and the triple-alpha process",
+    "url": "https://www.arxiv.org/pdf/1409.2959v1"
+   }
+  },
+  {
+   "stage": "earth",
+   "kind": "Reflection",
+   "statement": "The hydrogen in your water came from the Big Bang. Much of the iron in your blood came from supernovae.",
+   "data": "Hydrogen is about 13.8 billion years old · Carbon and oxygen: fused inside stars",
+   "source": {
+    "label": "NASA APOD, Where Your Elements Came From",
+    "url": "https://apod.nasa.gov/apod/ap260914.html"
+   }
+  },
+  {
+   "stage": "earth",
+   "kind": "Fact",
+   "statement": "Of 6,445 confirmed exoplanets, Earth is the only one known to be just right for life.",
+   "data": "NASA Exoplanet Archive · October 2026",
+   "source": {
+    "label": "NASA Exoplanet Archive, news",
+    "url": "https://exoplanetarchive.ipac.caltech.edu/docs/exonews_archive.html"
+   }
+  },
+  {
+   "stage": "earth",
+   "kind": "Fact",
+   "statement": "Only about 45 of them are rocky and sit in their star’s habitable zone.",
+   "data": "45 of 6,445 is about 0.7%",
+   "source": {
+    "label": "IBTimes, 2026 catalogue of rocky habitable-zone planets",
+    "url": "https://www.ibtimes.co.uk/astronomers-identify-45-exoplanets-prime-candidates-life-1788250"
+   }
+  },
+  {
+   "stage": "earth",
+   "kind": "Fact",
+   "statement": "Earth averages 15 °C. Venus averages 464 °C. Mars, −63 °C.",
+   "data": "Water is liquid only between 0 and 100 °C",
+   "source": {
+    "label": "NASA, Earth Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+   }
+  },
+  {
+   "stage": "earth",
+   "kind": "Fact",
+   "statement": "Without its greenhouse effect, Earth’s surface would average −18 °C: frozen solid.",
+   "data": "The greenhouse effect adds about 33 °C · Mostly water vapour, plus a trace of carbon dioxide",
+   "source": {
+    "label": "Datastreme Atmosphere, greenhouse warming",
+    "url": "https://www.aos.wisc.edu/~hopkins/dstreme/fall/f06w04m_sup.html"
+   }
+  },
+  {
+   "stage": "earth",
+   "kind": "Fact",
+   "statement": "The last ice age was only 6 °C colder than today.",
+   "data": "Glaciers covered much of North America and Europe",
+   "source": {
+    "label": "University of Arizona, how cold was the ice age",
+    "url": "https://news.arizona.edu/news/how-cold-was-ice-age-researchers-now-know"
+   }
+  },
+  {
+   "stage": "earth",
+   "kind": "Fact",
+   "statement": "All of Earth’s water would fit in a ball just 1,385 km wide.",
+   "data": "About 0.13% of Earth’s volume · The ocean covers 71% of the surface",
+   "source": {
+    "label": "USGS Water Science School, how much water is on Earth",
+    "url": "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth"
+   }
+  },
+  {
+   "stage": "earth",
+   "kind": "Fact",
+   "statement": "Ice floats, so lakes freeze from the top down and liquid water survives beneath.",
+   "data": "Water is densest at 4 °C · Most liquids freeze from the bottom up",
+   "source": {
+    "label": "Britannica, why water freezes from the top down",
+    "url": "https://www.britannica.com/story/why-does-water-freeze-from-the-top-down"
+   }
+  },
+  {
+   "stage": "earth",
+   "kind": "Fact",
+   "statement": "Plate tectonics recycles carbon into a slow thermostat. Earth is the only planet in the solar system with it.",
+   "data": "Venus, the same size, has none",
+   "source": {
+    "label": "National Geographic, what makes Earth habitable",
+    "url": "https://www.nationalgeographic.com/science/article/150907-earth-planet-habitable-extraterrestrial-space-science"
+   }
+  },
+  {
+   "stage": "earth",
+   "kind": "Fact",
+   "statement": "Earth’s air had almost no oxygen until about 2.4 billion years ago, when microbes made it.",
+   "data": "The Great Oxidation Event",
+   "source": {
+    "label": "NASA Astrobiology, Antarctic microbes and Earth’s oxygen",
+    "url": "https://astrobiology.nasa.gov/news/antarctic-microbes-hold-clue-to-earths-oxygen/"
+   }
+  },
+  {
+   "stage": "earth",
+   "kind": "Fact",
+   "statement": "Earth’s oxygen-rich air has only about 1 billion years left.",
+   "data": "1.08 ± 0.14 billion years (Ozaki and Reinhard, 2021) · Oxygen-rich for only 20–30% of Earth’s inhabited history",
+   "source": {
+    "label": "Toho University and Georgia Tech, oxygen-rich air lifespan",
+    "url": "https://www.eurekalert.org/news-releases/825455"
+   }
+  },
+  {
+   "stage": "shields",
+   "kind": "Fact",
+   "statement": "Earth’s magnetic field deflects the solar wind, a stream of charged particles that would otherwise strip our air away.",
+   "data": "It holds the wind off at 64,000 km, about 10 Earth radii · Solar wind ≈ 1 million mph",
+   "source": {
+    "label": "NASA, Earth’s magnetosphere",
+    "url": "https://www.nasa.gov/image-article/earths-magnetosphere-3"
+   }
+  },
+  {
+   "stage": "shields",
+   "kind": "Fact",
+   "statement": "That magnetic field is made by liquid iron churning in Earth’s core.",
+   "data": "Venus, Earth’s size twin, has none · Any Venus field is at least 100,000× weaker",
+   "source": {
+    "label": "Venus review, magnetic measurements",
+    "url": "https://arxiv.org/pdf/2404.07669"
+   }
+  },
+  {
+   "stage": "shields",
+   "kind": "Fact",
+   "statement": "Mars lost its magnetic field about 4 billion years ago, and the solar wind stripped away most of its air.",
+   "data": "This is what no shield looks like",
+   "source": {
+    "label": "University of Arizona, how Mars lost its atmosphere",
+    "url": "https://news.arizona.edu/news/how-mars-lost-its-atmosphere-and-became-frigid-desert"
+   }
+  },
+  {
+   "stage": "shields",
+   "kind": "Fact",
+   "statement": "The atmosphere absorbs deadly high-energy ultraviolet and X-rays.",
+   "data": "All of Earth’s air, squeezed to sea-level density, is only 8 km thick · A blanket thinner than a mountain range",
+   "source": {
+    "label": "EarthDate, how much air is there",
+    "url": "https://earthdate.org/files/000/004/075/EarthDate_391_C.pdf"
+   }
+  },
+  {
+   "stage": "shields",
+   "kind": "Fact",
+   "statement": "The atmosphere also burns up space dust and small meteoroids before they reach you.",
+   "data": "About 25 tons of dust enter every day · They vaporise around 90 km up",
+   "source": {
+    "label": "NASA Goddard, tiny meteors leave smoke",
+    "url": "https://www.nasa.gov/feature/goddard/2021/tiny-meteors-leave-smoke-in-atmosphere-nasa-studying-it"
+   }
+  },
+  {
+   "stage": "shields",
+   "kind": "Fact",
+   "statement": "The ozone layer absorbs most of the Sun’s harmful ultraviolet, the kind that damages DNA.",
+   "data": "Squeezed to sea-level pressure, it would be just 3 mm thick · Absorbs 97–99% of mid-range ultraviolet · Sits 15 to 35 km up",
+   "source": {
+    "label": "NASA Ozone Watch, Dobson units",
+    "url": "https://ozonewatch.gsfc.nasa.gov/facts/dobson_SH.html"
+   }
+  },
+  {
+   "stage": "shields",
+   "kind": "Fact",
+   "statement": "The Sun’s own wind blows a huge bubble that pushes back most galactic cosmic rays.",
+   "data": "The bubble reaches 121.7 AU from the Sun · Voyager 1 crossed its edge in 2012",
+   "source": {
+    "label": "AGU, Voyager 1 and the heliosphere’s edge",
+    "url": "https://www.sciencedaily.com/releases/2013/03/130320134256.htm"
+   }
+  },
+  {
+   "stage": "shields",
+   "kind": "Fact",
+   "statement": "The Sun holds its energy steady, changing by only 0.1% across an 11-year cycle.",
+   "data": "1,361 W/m² reach Earth",
+   "source": {
+    "label": "NASA, solar irradiance and the 11-year cycle",
+    "url": "https://www.nasa.gov/?p=94689"
+   }
+  },
+  {
+   "stage": "shields",
+   "kind": "Fact",
+   "statement": "Supernovas stay far away. One within 25–30 light-years would strip half of Earth’s ozone.",
+   "data": "The nearest candidate, Spica, is 250 light-years away",
+   "source": {
+    "label": "Universe Today, can a nearby supernova cause a mass extinction",
+    "url": "https://www.universetoday.com/articles/can-any-nearby-supernova-cause-a-mass-extinction"
+   }
+  },
+  {
+   "stage": "shields",
+   "kind": "Fact",
+   "statement": "Earth’s air pressure is 1 bar. Venus: 92 bar. Mars: 0.006 bar.",
+   "data": "Earth’s air: 78% nitrogen, 21% oxygen",
+   "source": {
+    "label": "NASA, Venus Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+   }
+  },
+  {
+   "stage": "moon",
+   "kind": "Fact",
+   "statement": "The Moon and the Sun look the same size in our sky, to within about 3%.",
+   "data": "Sun 0.533° · Moon 0.518° · 400× wider, 400× farther",
+   "source": {
+    "label": "NASA, Moon Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+   }
+  },
+  {
+   "stage": "moon",
+   "kind": "Fact",
+   "statement": "The Moon is 27% of Earth’s width. Ganymede is 4% of Jupiter’s, and Titan 4% of Saturn’s.",
+   "data": "Moon 3,475 km · Earth 12,742 km · Ratios calculated from NASA fact sheets",
+   "source": {
+    "label": "NASA, Moon Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+   }
+  },
+  {
+   "stage": "moon",
+   "kind": "Fact",
+   "statement": "The Moon holds Earth’s tilt steady, which keeps our seasons mild.",
+   "data": "Tilt stays between 22.1° and 24.5° · The Moon’s role is still debated",
+   "source": {
+    "label": "NASA NTRS, Rotation of a Moonless Earth",
+    "url": "https://ntrs.nasa.gov/citations/20140011208"
+   }
+  },
+  {
+   "stage": "moon",
+   "kind": "Fact",
+   "statement": "A Mars-size planet hit Earth 4.5 billion years ago and made the Moon.",
+   "data": "The impact may also have started Earth’s magnetic field (a hypothesis) · Venus likely had no such impact, and has no field",
+   "source": {
+    "label": "Jacobson et al., cores of Earth and Venus",
+    "url": "https://arxiv.org/pdf/1710.01770"
+   }
+  },
+  {
+   "stage": "sun",
+   "kind": "Fact",
+   "statement": "Over 3 in 4 stars are red dwarfs. Only about 6% are Sun-like.",
+   "data": "RECONS census of nearby star systems",
+   "source": {
+    "label": "Big Think, RECONS census of nearby stars",
+    "url": "https://bigthink.com/?p=151869"
+   }
+  },
+  {
+   "stage": "sun",
+   "kind": "Fact",
+   "statement": "Red dwarfs’ habitable zones are tiny: 44 of them add up to less than one Sun-like star’s.",
+   "data": "Most stars are poor hosts for life",
+   "source": {
+    "label": "Universe Today, red dwarfs’ tiny habitable zones",
+    "url": "https://www.universetoday.com/articles/red-dwarfs-have-teeny-tiny-habitable-zones"
+   }
+  },
+  {
+   "stage": "sun",
+   "kind": "Fact",
+   "statement": "Earth orbits just 1% outside the hot edge of the Sun’s habitable zone.",
+   "data": "Zone ≈ 0.99–1.70 AU · Earth at 1.00 AU",
+   "source": {
+    "label": "Kopparapu et al., habitable zones, ApJ 2013",
+    "url": "https://vpl.uw.edu/publication/habitable-zones-around-main-sequence-stars-new-estimates-the-astrophysical-journal-2013/"
+   }
+  },
+  {
+   "stage": "sun",
+   "kind": "Fact",
+   "statement": "The Sun is 4.6 billion years old, with fuel for about 5 billion more.",
+   "data": "A little less than halfway through its life",
+   "source": {
+    "label": "NASA, Sun facts",
+    "url": "https://science.nasa.gov/sun/facts"
+   }
+  },
+  {
+   "stage": "sun",
+   "kind": "Fact",
+   "statement": "The Sun was 20–30% dimmer when Earth formed, yet its oceans stayed liquid.",
+   "data": "The faint young Sun paradox",
+   "source": {
+    "label": "NASA Astrobiology, the faint young Sun paradox",
+    "url": "https://astrobiology.nasa.gov/nai/articles/2016/6/23/a-possible-solution-to-faint-young-sun-paradox-in-primordial-asteroid-impacts/index.html"
+   }
+  },
+  {
+   "stage": "sun",
+   "kind": "Fact",
+   "statement": "Stars can only make carbon through one narrow nuclear trick, which Hoyle predicted before anyone had seen it.",
+   "data": "Predicted 1953, found within months",
+   "source": {
+    "label": "Lähde, Meißner, Epelbaum, fine-tunings in the triple-alpha process",
+    "url": "https://arxiv.org/pdf/1906.00607"
+   }
+  },
+  {
+   "stage": "mercury",
+   "kind": "Fact",
+   "statement": "Mercury swings from 427 °C to −173 °C every day.",
+   "data": "No atmosphere to hold the heat",
+   "source": {
+    "label": "NASA, Mercury Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html"
+   }
+  },
+  {
+   "stage": "venus",
+   "kind": "Fact",
+   "statement": "Venus is Earth’s size twin, yet its surface melts lead.",
+   "data": "464 °C · pressure 92 times Earth’s",
+   "source": {
+    "label": "NASA, Venus Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+   }
+  },
+  {
+   "stage": "mars",
+   "kind": "Fact",
+   "statement": "Mars once had liquid water and thicker air. The solar wind stripped most of it.",
+   "data": "Now −63 °C",
+   "source": {
+    "label": "University of Arizona, how Mars lost its atmosphere",
+    "url": "https://news.arizona.edu/news/how-mars-lost-its-atmosphere-and-became-frigid-desert"
+   }
+  },
+  {
+   "stage": "jupiter",
+   "kind": "Fact",
+   "statement": "Jupiter could hold 1,300 Earths, yet it has no surface to stand on.",
+   "data": "Gas and liquid all the way down",
+   "source": {
+    "label": "NASA, Jupiter Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+   }
+  },
+  {
+   "stage": "saturn",
+   "kind": "Fact",
+   "statement": "Saturn is less dense than water. It has no surface at all.",
+   "data": "0.69 g/cm³ · water 1.00 g/cm³",
+   "source": {
+    "label": "NASA, Saturn Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html"
+   }
+  },
+  {
+   "stage": "uranus",
+   "kind": "Fact",
+   "statement": "Uranus averages −197 °C, tipped on its side.",
+   "data": "Axial tilt 97.8°",
+   "source": {
+    "label": "NASA, Uranus Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/uranusfact.html"
+   }
+  },
+  {
+   "stage": "neptune",
+   "kind": "Fact",
+   "statement": "Neptune averages −201 °C, and sunlight takes over 4 hours to reach it.",
+   "data": "4,495 million km from the Sun",
+   "source": {
+    "label": "NASA, Neptune Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html"
+   }
+  },
+  {
+   "stage": "system",
+   "kind": "Fact",
+   "statement": "All eight planets orbit within 7° of one flat plane, in the same direction.",
+   "data": "Mercury 7.0° · Earth 0° · Neptune 1.8°",
+   "source": {
+    "label": "NASA, Planetary Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+   }
+  },
+  {
+   "stage": "system",
+   "kind": "Fact",
+   "statement": "Out of eight planets, only Earth has liquid water on its surface.",
+   "data": "Earth 15 °C · Venus 464 °C · Mars −63 °C",
+   "source": {
+    "label": "NASA, Earth facts",
+    "url": "https://science.nasa.gov/earth/facts/"
+   }
+  },
+  {
+   "stage": "interstellar",
+   "kind": "Fact",
+   "statement": "At Voyager’s speed, the nearest star is 73,000 years away.",
+   "data": "17 km/s · Proxima Centauri is 4.24 light-years away",
+   "source": {
+    "label": "NASA, Voyager 1 and the light-day",
+    "url": "https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/"
+   }
+  },
+  {
+   "stage": "interstellar",
+   "kind": "Fact",
+   "statement": "The nearest Earth-size habitable world is probably about 20 light-years away.",
+   "data": "≈4 such planets within 10 parsecs · 95% confidence · About 350,000 years at Voyager’s speed",
+   "source": {
+    "label": "Bryson et al., Kepler habitable-zone planets",
+    "url": "https://arxiv.org/abs/2010.14812"
+   }
+  },
+  {
+   "stage": "interstellar",
+   "kind": "Fact",
+   "statement": "About half of Sun-like stars may host an Earth-size world in the habitable zone.",
+   "data": "0.37–0.60 per star · Kepler data · Size and distance are only the first filter",
+   "source": {
+    "label": "Bryson et al., Kepler habitable-zone planets",
+    "url": "https://arxiv.org/abs/2010.14812"
+   }
+  },
+  {
+   "stage": "interstellar",
+   "kind": "Fact",
+   "statement": "The most common planets in the galaxy are 1.4–2.8× Earth’s width. We have none.",
+   "data": "Our solar system has no planets in that size range",
+   "source": {
+    "label": "OpenStax Astronomy, exoplanets everywhere",
+    "url": "https://openstax.org/books/astronomy/pages/21-5-exoplanets-everywhere-what-we-are-learning"
+   }
+  },
+  {
+   "stage": "galaxy",
+   "kind": "Fact",
+   "statement": "The Sun is carrying you around the galaxy at 828,000 km/h.",
+   "data": "One lap ≈ 230 million years",
+   "source": {
+    "label": "NASA StarChild",
+    "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question18.html"
+   }
+  },
+  {
+   "stage": "galaxy",
+   "kind": "Fact",
+   "statement": "You live 28,000 light-years from the centre of a galaxy 100,000 light-years wide.",
+   "data": "Milky Way ≈ 100,000 light-years across",
+   "source": {
+    "label": "NASA StarChild",
+    "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question18.html"
+   }
+  },
+  {
+   "stage": "galaxy",
+   "kind": "Fact",
+   "statement": "We orbit inside a narrow ring of the galaxy that models call safest for complex life.",
+   "data": "Ring ≈ 23,000–29,000 light-years out · A ring 6,000 light-years wide in a 100,000-wide disc · still debated",
+   "source": {
+    "label": "Lineweaver et al., Science 2004",
+    "url": "https://arxiv.org/abs/astro-ph/0401024"
+   }
+  },
+  {
+   "stage": "localgroup",
+   "kind": "Fact",
+   "statement": "Andromeda is 2.5 million light-years away, and moving toward us at 250,000 mph.",
+   "data": "The next big galaxy over · About 43 billion years at Voyager’s speed",
+   "source": {
+    "label": "NASA, Hubble and Andromeda",
+    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-shows-milky-way-is-destined-for-head-on-collision-with-andromeda-galaxy"
+   }
+  },
+  {
+   "stage": "localgroup",
+   "kind": "Fact",
+   "statement": "Our Local Group holds more than 54 galaxies inside 10 million light-years.",
+   "data": "Milky Way and Andromeda are the giants · Light itself needs 10 million years to cross it",
+   "source": {
+    "label": "Christian Science Monitor, on Laniakea",
+    "url": "https://csmonitor.com/Science/2014/0903/This-old-supercluster-Scientists-measure-the-massive-place-we-call-home"
+   }
+  },
+  {
+   "stage": "virgo",
+   "kind": "Reflection",
+   "statement": "We used to live in the Virgo Supercluster. Then astronomers mapped how galaxies move, and found a bigger home.",
+   "data": "Redrawn in 2014",
+   "source": {
+    "label": "Nature via Scientific American, Laniakea",
+    "url": "https://www.scientificamerican.com/article/milky-way-found-to-belong-to-a-supersize-supercluster-video/"
+   }
+  },
+  {
+   "stage": "virgo",
+   "kind": "Fact",
+   "statement": "A galaxy cluster holds hundreds to thousands of galaxies. The Coma cluster has over 1,000.",
+   "data": "Coma ≈ 20 million light-years across",
+   "source": {
+    "label": "NASA, Large Scale Structures",
+    "url": "https://science.nasa.gov/universe/galaxies/large-scale-structures"
+   }
+  },
+  {
+   "stage": "laniakea",
+   "kind": "Fact",
+   "statement": "Our home supercluster, Laniakea, holds 100,000 galaxies in 520 million light-years.",
+   "data": "Mass ≈ 10¹⁷ Suns",
+   "source": {
+    "label": "Tully et al., Nature 2014",
+    "url": "https://www.arxiv.org/abs/1409.0880"
+   }
+  },
+  {
+   "stage": "laniakea",
+   "kind": "Reflection",
+   "statement": "Laniakea is Hawaiian for “immense heaven.” The Milky Way sits near its edge.",
+   "data": "Named in 2014",
+   "source": {
+    "label": "University of Hawaiʻi News",
+    "url": "https://www.hawaii.edu/news/2014/09/03/uh-scientist-maps-supercluster-of-galaxies-names-it-laniakea/"
+   }
+  },
+  {
+   "stage": "web",
+   "kind": "Fact",
+   "statement": "On the largest scale, galaxies hang on threads around vast empty voids.",
+   "data": "Sloan Great Wall ≈ 1.4 billion light-years long",
+   "source": {
+    "label": "NASA, Large Scale Structures",
+    "url": "https://science.nasa.gov/universe/galaxies/large-scale-structures"
+   }
+  },
+  {
+   "stage": "web",
+   "kind": "Fact",
+   "statement": "In simulations, empty voids fill about 77% of the universe.",
+   "data": "Walls ≈ 18% · filaments ≈ 6%",
+   "source": {
+    "label": "Aguerri & Zarattini, arXiv",
+    "url": "https://arxiv.org/pdf/2601.13309"
+   }
+  },
+  {
+   "stage": "universe",
+   "kind": "Fact",
+   "statement": "It took 13.8 billion years: stars cooked heavy elements, supernovae scattered them, and new stars and planets formed from the ashes.",
+   "data": "The Sun formed about 9 billion years after the Big Bang",
+   "source": {
+    "label": "NASA, Galaxy Basics",
+    "url": "https://science.nasa.gov/universe/galaxies/"
+   }
+  },
+  {
+   "stage": "universe",
+   "kind": "Fact",
+   "statement": "The observable universe is about 93 billion light-years across, and life is confirmed in exactly one place.",
+   "data": "Radius ≈ 46.5 billion light-years",
+   "source": {
+    "label": "WorldAtlas, the observable universe",
+    "url": "https://worldatlas.com/space/is-the-universe-infinite.html"
+   }
+  },
+  {
+   "stage": "universe",
+   "kind": "Fact",
+   "statement": "We can only ever reach galaxies within 16 billion light-years, about 4% of the observable universe.",
+   "data": "Cosmic event horizon ≈ 16 billion light-years",
+   "source": {
+    "label": "Davis & Lineweaver, Expanding Confusion",
+    "url": "https://arxiv.org/pdf/astro-ph/0310808"
+   }
+  },
+  {
+   "stage": "universe",
+   "kind": "Reflection",
+   "statement": "The universe holds about 2 trillion galaxies, and one small planet where something counted them.",
+   "data": "Observable universe ≈ 2 trillion galaxies",
+   "source": {
+    "label": "NASA, Hubble galaxy census",
+    "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-observable-universe-contains-10-times-more-galaxies-than-previously-thought/"
+   }
+  },
+  {
+   "stage": "universe",
+   "kind": "Reflection",
+   "statement": "The universe is 13.8 billion years old. You get a sliver of it.",
+   "data": "Milky Way ≈ 13.6 billion years old",
+   "source": {
+    "label": "NASA, Galaxy Basics",
+    "url": "https://science.nasa.gov/universe/galaxies/"
+   }
+  },
+  {
+   "stage": "finetune",
+   "kind": "Reflection",
+   "statement": "A handful of numbers had to land in tiny ranges for atoms, stars and life to exist.",
+   "data": "Gravity, the strong force, the fine-structure constant, dark energy · The effects are calculated in detail; why they hold these values is an open question",
+   "source": {
+    "label": "Martin Rees interview, Just Six Numbers",
+    "url": "https://simonsingh.net/media/articles/maths-and-science/interview-with-sir-martin-rees"
+   }
+  },
+  {
+   "stage": "finetune",
+   "kind": "Fact",
+   "statement": "The strong nuclear force must sit inside a window just 0.5% wide, or stars cannot make both carbon and oxygen.",
+   "data": "Outside it, carbon or oxygen drops 30–1,000× · Oberhummer et al., 2000 · an estimate",
+   "source": {
+    "label": "Oberhummer, Csótó & Schlattl, Science 2000",
+    "url": "https://arxiv.org/pdf/astro-ph/0007178"
+   }
+  },
+  {
+   "stage": "finetune",
+   "kind": "Fact",
+   "statement": "The fine-structure constant, 1/137, controls how atoms hold together. A 4% shift in the electric force breaks stellar carbon or oxygen.",
+   "data": "Measured to ten digits · Oberhummer et al., 2000 · an estimate",
+   "source": {
+    "label": "Oberhummer, Csótó & Schlattl, Science 2000",
+    "url": "https://arxiv.org/pdf/astro-ph/0007178"
+   }
+  },
+  {
+   "stage": "finetune",
+   "kind": "Fact",
+   "statement": "Gravity is 10³⁶ times weaker than electricity. Make it a million times stronger and stars burn out in 10,000 years.",
+   "data": "A 1 followed by 36 zeros · Martin Rees, Just Six Numbers",
+   "source": {
+    "label": "Martin Rees interview, Just Six Numbers",
+    "url": "https://simonsingh.net/media/articles/maths-and-science/interview-with-sir-martin-rees"
+   }
+  },
+  {
+   "stage": "finetune",
+   "kind": "Fact",
+   "statement": "Dark energy is 10¹²⁰ times smaller than physics predicts. Make it much larger and galaxies never form.",
+   "data": "A 1 followed by 120 zeros · Weinberg’s galaxy-formation limit",
+   "source": {
+    "label": "Martel, Shapiro, Weinberg, likely values of the cosmological constant",
+    "url": "https://arxiv.org/pdf/astro-ph/9701099"
+   }
+  },
+  {
+   "stage": "finetune",
+   "kind": "Fact",
+   "statement": "One second after the Big Bang, the expansion rate was balanced to 1 part in 100 quadrillion. A hair slower and the universe collapses again.",
+   "data": "A 1 followed by 17 zeros · Stephen Hawking, A Brief History of Time",
+   "source": {
+    "label": "The Spinoff, on Hawking’s quote",
+    "url": "https://www.thespinoff.co.nz/science/01-08-2018/this-creationist-claptrap-has-absolutely-no-place-in-a-science-class"
+   }
+  },
+  {
+   "stage": "finetune",
+   "kind": "Fact",
+   "statement": "The early universe was smooth to 1 part in 100,000. Those tiny ripples became every galaxy.",
+   "data": "Measured by COBE and WMAP",
+   "source": {
+    "label": "NASA, COBE science results",
+    "url": "https://asd.gsfc.nasa.gov/archive/mather/cobe/science.html"
+   }
+  },
+  {
+   "stage": "finetune",
+   "kind": "Fact",
+   "statement": "For every billion pairs of matter and antimatter, one matter particle survived. We are that leftover.",
+   "data": "1 in 1,000,000,000 · Without that surplus, everything annihilates into light",
+   "source": {
+    "label": "CERN, the matter–antimatter asymmetry problem",
+    "url": "https://home.cern/about/physics/search-antimatter"
+   }
+  },
+  {
+   "stage": "finetune",
+   "kind": "Fact",
+   "statement": "Penrose estimated our universe’s ordered start at 1 chance in 10^(10¹²³).",
+   "data": "A 1 followed by 10¹²³ zeros · An estimate",
+   "source": {
+    "label": "Goldstein, Boltzmann’s approach (Penrose estimate)",
+    "url": "https://arxiv.org/pdf/cond-mat/0105242"
+   }
+  },
+  {
+   "stage": "odds",
+   "kind": "Fact",
+   "statement": "The odds of you being born are about 400 trillion to 1.",
+   "data": "400,000,000,000,000 to 1 · A popular estimate, not a precise measurement",
+   "source": {
+    "label": "Ali Binazir, Are You a Miracle? (HuffPost)",
+    "url": "https://www.huffpost.com/entry/probability-being-born_b_877853"
+   }
+  },
+  {
+   "stage": "odds",
+   "kind": "Fact",
+   "statement": "Count every ancestor too, and one estimate puts the odds of you at 1 in 10^2,685,000.",
+   "data": "A 1 followed by 2.7 million zeros · The whole universe holds only about 10⁸⁰ atoms",
+   "source": {
+    "label": "Ali Binazir, Are You a Miracle? (HuffPost)",
+    "url": "https://www.huffpost.com/entry/probability-being-born_b_877853"
+   }
+  },
+  {
+   "stage": "odds",
+   "kind": "Fact",
+   "statement": "Each key step toward intelligent life was likely to take longer than Earth has existed.",
+   "data": "Four steps in 4.5 billion years · A statistical estimate",
+   "source": {
+    "label": "Snyder-Beattie et al., Astrobiology 2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7997718"
+   }
+  }
+ ]
+}
